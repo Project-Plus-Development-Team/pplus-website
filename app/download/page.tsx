@@ -140,7 +140,13 @@ export default async function Download() {
 				<Note>
 					Looking for past releases/versions?{" "}
 					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases">
-						Browse all Project+ releases on GitHub
+						Browse all Project+ releases on GitHub.
+					</a>
+				</Note>
+				<Note>
+					Need a fresh SD card?{" "}
+					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases/download/latest/sd.raw">
+						Grab it here.
 					</a>
 				</Note>
 			</section>

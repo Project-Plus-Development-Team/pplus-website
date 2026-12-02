@@ -139,7 +139,7 @@ export default async function Download() {
 				</Note>
 				<Note>
 					Need a fresh SD card?{" "}
-					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases/download/latest/sd.raw">
+					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases/download/v3.2.1/sd.raw">
 						Grab it here.
 					</a>
 				</Note>

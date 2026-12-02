@@ -138,7 +138,7 @@ export default async function Download() {
 					Wii Lite only changes music compression to fit on a 2 GB SD card.
 				</Note>
 				<Note>
-					Need a fresh SD card?{" "}
+					Need a fresh Dolphin SD card?{" "}
 					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases/download/v3.2.1/sd.raw">
 						Grab it here.
 					</a>

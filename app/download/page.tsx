@@ -138,17 +138,17 @@ export default async function Download() {
 					Wii Lite only changes music compression to fit on a 2 GB SD card.
 				</Note>
 				<Note>
-					Looking for past releases/versions?{" "}
-					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases">
-						Browse all Project+ releases on GitHub.
-					</a>
-				</Note>
-				<Note>
 					Need a fresh SD card?{" "}
 					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases/download/latest/sd.raw">
 						Grab it here.
 					</a>
 				</Note>
+				<Note>
+					Looking for past releases/versions?{" "}
+					<a href="https://github.com/Project-Plus-Development-Team/PPlusReleases/releases">
+						Browse all Project+ releases on GitHub.
+					</a>
+				</Note>	
 			</section>
 			<hr />
 			<section>

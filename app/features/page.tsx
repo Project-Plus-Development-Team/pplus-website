@@ -18,6 +18,7 @@ const toc = {
 	"shortcuts-tag-list": "CSS name entry / tag list",
 	"shortcuts-sss": "Stage selection screen",
 	"shortcuts-replays": "Replays",
+	"shortcuts-launcher": "Launcher",
 	"shortcuts-misc": "Misc",
 	"game-modes": "Game modes",
 	"training-practice-controls": "Training, practice and controls",
@@ -111,6 +112,7 @@ export default function Features() {
 							<TOCEntry tocKey="shortcuts-tag-list" />
 							<TOCEntry tocKey="shortcuts-sss" />
 							<TOCEntry tocKey="shortcuts-replays" />
+							<TOCEntry tocKey="shortcuts-launcher" />
 							<TOCEntry tocKey="shortcuts-misc" />
 						</TOCEntry>
 						<TOCEntry tocKey="game-modes" />
@@ -338,6 +340,12 @@ export default function Features() {
 							controls list when pressing <code>Y</code> in the tag list, or HP
 							list in stamina mode.
 						</NoteRow>
+						<tr>
+							<td>Go to custom controls menu then back to CSS</td>
+							<td>
+								Hold <code>L</code> while creating a new name
+							</td>
+						</tr>
 						<BannerRow tocKey="shortcuts-sss" img="stage-selection-screen" />
 						<tr>
 							<td>Swap stage selection screen layouts / presets</td>
@@ -544,6 +552,25 @@ export default function Features() {
 							on any frame, and checking any possible DI trajectories during
 							replay playback (e.g. find the best survival DI for any move)
 						</NoteRow>
+						<BannerRow tocKey="shortcuts-launcher" img="launcher" />
+						<tr>
+							<td>Navigate menu</td>
+							<td>
+								Press console <code>POWER</code> button
+							</td>
+						</tr>
+						<tr>
+							<td>Confirm selection</td>
+							<td>
+								Press console <code>RESET</code> button
+							</td>
+						</tr>
+						<tr>
+							<td>Show game and launcher version numbers</td>
+							<td>
+								Press <code>Y</code> (GameCube) or <code>+</code> (Wiimote)
+							</td>
+						</tr>
 						<BannerRow tocKey="shortcuts-misc" img="misc" />
 						<tr>
 							<td>Set a music track in My Music to minimum frequency</td>

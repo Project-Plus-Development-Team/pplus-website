@@ -1,19 +1,21 @@
 <root>
 	<game>
-		<update updateVersion="3.2.1" length="16922967" md5="7c7ba45ad2a2d81dc211667902938810">
+		<update updateVersion="" length="" md5="">
 			<baseVersionsSupported>
-				<baseVersion>3.2</baseVersion>
+				<baseVersion>*</baseVersion>
 			</baseVersionsSupported>
-			<url>https://projectplusgame.com/launcher/p+update-3.2-3.2.1.7z</url>
+			<url></url>
+			<updateNews></updateNews>
 		</update>
 	</game>
 	<launcher>
 		<update updateVersion="" length="" md5="">
-		<baseVersionsSupported>
-			<baseVersion>*</baseVersion>
-		</baseVersionsSupported>
-		<url></url>
+			<baseVersionsSupported>
+				<baseVersion>*</baseVersion>
+			</baseVersionsSupported>
+			<url></url>
+			<updateNews></updateNews>
 		</update>
 	</launcher>
-	<news>Project+ 3.2.1 has been released! Update today!</news>
+	<news>You are up to date. No news at this time.</news>
 </root>
